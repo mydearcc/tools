@@ -47,6 +47,8 @@
 
 ### 在线转换
 
+- [SCloudConverter](https://scloudconverter.com) - Free online SoundCloud to MP3 audio converter, fast browser export without registration.
+
 <a href="https://web.fly63.com/tool/csass"   target="_blank">Sass/Less/Stylus在线转换工具</a>
 
 <a href="https://web.fly63.com/tool/color"   target="_blank">RGB/RGBA/HEX/HSL/HSV颜色在线转换工具</a>
